@@ -1,0 +1,3 @@
+[submodule "client"]
+	path = client
+	url = https://github.com/khushboo20kumari/gao_sakhi_project.git
